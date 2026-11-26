@@ -1,0 +1,21 @@
+
+# Foot-Traffic & Line-Crossing Counter
+
+## Overview
+A Computer Vision module designed to detect and track people entering and exiting a retail store using video footage.
+
+## Objective
+- Detect people in retail entrance videos.
+- Track detected people across frames using tracking IDs.
+- Count customer entry and exit events using a virtual line.
+- Calculate estimated store occupancy.
+
+## Technologies
+- Python
+- Ultralytics YOLO
+- ByteTrack
+- OpenCV
+- Supervision
+
+## Project Status
+Day 1 – Project setup, dependency installation, and sample videos collected.
