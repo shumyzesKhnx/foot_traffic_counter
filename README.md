@@ -21,3 +21,4 @@ A Computer Vision module designed to detect and track people entering and exitin
 
 - **Day 1:** Project setup, dependencies installed, and sample videos collected.
 - **Day 2:** Implemented YOLO-based person detection and tracking using ByteTrack with persistent tracking IDs.
+- **Day 3:** Implemented virtual entrance line visualization, bottom-center position tracking, and movement trajectories for tracked people.
